@@ -1,0 +1,277 @@
+/*======================================ACHIEVEMNENTS============================================*/
+.about_achievements{
+    margin-top: 3rem;
+}
+.about_achievements-container{
+    display: grid;
+    grid-template-columns: 40% 60%;
+    gap: 5rem;
+}
+/* ================= ABOUT PAGE DROP-DOWN & SVG FLOAT ================= */
+/* Left Side: Drop-Down Entrance + Continuous Floating SVG */
+.about_achievements-left {
+    opacity: 0;
+    animation: aboutDropDown 0.85s ease-out 0.15s forwards;
+}
+
+.about_achievements-left img,
+.about_achievements-left svg {
+    animation: aboutFloat 4s ease-in-out 1s infinite;
+    filter: drop-shadow(0 15px 25px rgba(108, 99, 255, 0.3));
+}
+
+/* Right Side: Staggered Drop-Down Entrance */
+.about_achievements-right h1 {
+    opacity: 0;
+    animation: aboutDropDown 0.8s ease-out 0.1s forwards;
+}
+
+.about_achievements-right > p {
+    opacity: 0;
+    animation: aboutDropDown 0.8s ease-out 0.3s forwards;
+}
+
+.achievements_cards .achievement_card:nth-child(1) {
+    opacity: 0;
+    animation: aboutDropDown 0.75s ease-out 0.45s forwards;
+}
+
+.achievements_cards .achievement_card:nth-child(2) {
+    opacity: 0;
+    animation: aboutDropDown 0.75s ease-out 0.6s forwards;
+}
+
+.achievements_cards .achievement_card:nth-child(3) {
+    opacity: 0;
+    animation: aboutDropDown 0.75s ease-out 0.75s forwards;
+}
+
+/* Keyframes */
+@keyframes aboutDropDown {
+    0% {
+        opacity: 0;
+        transform: translateY(-35px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes aboutFloat {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+
+
+
+
+
+
+.about_achievements-right >p{
+    margin: 1.6rem 0 2.5rem;
+}
+.achievements_cards{
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 1.5rem;
+}
+.achievement_card{
+    background: var(--color-bg1);
+    padding: 1.6rem;
+    border-radius: 1rem;
+    text-align: center;
+}
+.achievement_card:hover{
+    background: var(--color-bg2);
+    box-shadow: 0 3rem 3rem rgba(0, 0, 0, 0.3);
+}
+
+.achievement_icon{
+    background: var(--color-danger);
+    padding: 0.6rem;
+    border-radius: 1rem;
+    display: inline-block;
+    margin-bottom: 2rem;
+    font-size: 2rem;
+}
+.achievement_card:nth-child(2) .achievement_icon{
+    background: var(--color-success);
+}
+.achievement_card:nth-child(3) .achievement_icon{
+    background: var(--color-primary);
+}
+.achievement_card p{
+    margin-top: 1rem;
+}
+/* ================= MEET OUR PROFESSORS ================= */
+.team {
+    background: var(--color-bg1);
+    box-shadow: inset 0 0 3rem rgba(0, 0, 0, 0.5);
+}
+
+.team_container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+}
+
+.team_member {
+    background: var(--color-bg2);
+    padding: 2rem;
+    border: 1px solid transparent;
+    border-radius: 1rem;
+    transition: var(--transition);
+    position: relative;
+    overflow: hidden;
+}
+
+.team_member:hover {
+    background: transparent;
+    border-color: var(--color-primary);
+}
+
+/* Avatar Icon Box: Black & White by default -> Full Color on Hover */
+.team_member-image {
+    width: 100%;
+    height: 11rem;
+    background: linear-gradient(135deg, var(--color-primary), var(--color-success));
+    border-radius: 0.8rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    filter: saturate(0);
+    transition: var(--transition);
+}
+
+.team_member-image i {
+    font-size: 4.5rem;
+    color: var(--color-white);
+    filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.35));
+    transition: var(--transition);
+}
+
+.team_member:hover .team_member-image {
+    filter: saturate(1);
+}
+
+.team_member:hover .team_member-image i {
+    transform: scale(1.08);
+}
+
+.team_member-info * {
+    text-align: center;
+    margin-top: 1.4rem;
+}
+
+.team_member-info p {
+    color: var(--color-light);
+    font-size: 0.85rem;
+}
+
+.team_member-socials {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    right: -100%;
+    display: flex;
+    flex-direction: column;
+    background: var(--color-primary);
+    border-radius: 1rem 0 0 1rem;
+    box-shadow: -2rem 0 2rem rgba(0, 0, 0, 0.3);
+    transition: var(--transition);
+}
+
+.team_member:hover .team_member-socials {
+    right: 0;
+}
+
+.team_member-socials a {
+    padding: 1rem;
+    color: var(--color-white);
+}
+
+.team_member-socials a:hover {
+    background: var(--color-bg2);
+}
+
+/* ================= TABLET & MOBILE RESPONSIVENESS ================= */
+@media screen and (max-width: 1024px) {
+    .team_container {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.5rem;
+    }
+
+    .team_member {
+        padding: 1rem;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .team_container {
+        grid-template-columns: 1fr 1fr;
+        gap: 0.7rem;
+    }
+
+    .team_member {
+        padding: 0.8rem;
+    }
+
+    .team_member p {
+        margin-bottom: 1.5rem;
+    }
+}
+
+
+/*======================================MEDIA QUARIES( TABLETS)============================================*/
+@media  screen and (max-width:1024px) {
+    .about_achievements{
+        margin-top: 2rem;
+    }
+    .about_achievements-container{
+        grid-template-columns: 1fr;
+        gap: 4rem;
+    }
+    .about_achievements-left{
+        width: 80%;
+        margin: 0 auto;
+    }
+    .team_container{
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.5rem;
+    }
+
+    .team_member{
+        padding: 1rem;
+    }
+}
+/*======================================MEDIA QUARIES( phones)============================================*/
+@media  screen and (max-width:600px){
+   .achievements_cards{
+    grid-template-columns: 1fr 1fr;
+    gap: 0.7rem;
+   }
+   .team_container{
+    grid-template-columns: 1fr 1fr ;
+    gap: 0.7rem;
+   }
+   .team_member{
+    padding: 0;
+   }
+   .team_member p{
+    margin-bottom: 1.5rem;
+   }
+}
+
+
+
+
+
+
+
+

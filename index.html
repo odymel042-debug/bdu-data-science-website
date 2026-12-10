@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>responsive data science website </title>
+    <link rel="stylesheet" href="./css/style.css">
+
+    
+
+    <!--------------------FONT AWSEOME CDN------------------->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+
+    <!--------------------SWIPERS CDN FOR THE TESTIMONIALS ------------------->
+<link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+/>
+    
+<!-----------------------------GOOGLE FONTS MONTSERRATE-------------------------->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+
+
+<body>
+    <nav>
+       <div class="container nav_container">
+        <a href="index.html"><h4>Data Science</h4></a>
+        <ul class="nav_menu">
+            <li><a href="index.html">Home</a></li>
+             <li><a href="about.html">About</a></li>
+              <li><a href="course.html">Course</a></li>
+              <li><a href="contact.html">Contact</a></li>
+        </ul>
+<button id="open-menu-btn"><i class="fa-solid fa-bars"></i></button>
+<button id="close-menu-btn"><i class="fa-solid fa-xmark"></i>
+</button>
+       </div>
+    </nav>
+<!------------------------------------------------END OF NAV BAR------------------------------------------------------->
+
+<header>
+    <div class="container header_container">
+        <div class="header_left">
+<h1>Welcome to Data Science at Bahir Dar University.</h1>
+    <p>Turn raw data into real-world impact. Explore machine learning, statistical modeling, 
+        and big data analytics to solve complex challenges across Ethiopia and beyond.
+    </p>
+<a href="course.html" class="btn btn-primary" > KNOW MORE</a>
+        </div>
+        <div class="header_right">
+<div class="header_right-image">
+    <img src="./image/header right.svg" alt="">
+</div>
+        </div>
+    </div>
+</header>
+
+<!------------------------------------------------END OF HEADER------------------------------------------------------->
+
+<section class="catagories">
+    <div class="container catagories_container">
+        <div class="catagories_left">
+<h1>Core Pillars</h1>
+<p>  Master the essential tools and foundations of modern data science from querying 
+                databases and statistical analysis to building intelligent machine learning models.</p>
+<a href="course.html" class="btn">Explore Curriculum</a>
+        </div>
+          <div class="catagories_right">
+
+<article class="category">
+    <span class="category_icon"><i class="fa-brands fa-python"></i></span>
+    <h5>Python &amp; Databases <h5>
+    <p> Write clean, efficient code for data wrangling, automation, and scientific computing.</p>
+</article>
+
+<article class="category">
+    <span class="category_icon"> <i class="fa-solid fa-database"></i></span>
+    <h5>SQL &amp; Databases</h5>
+    <p>Query, structure, and manage relational and NoSQL datasets at scale</p>
+</article>
+
+<article class="category">
+    <span class="category_icon"> <i class="fa-solid fa-brain"></i></span>
+    <h5>Machine Learning</h5>
+    <p>Build predictive models, neural networks, and AI systems that learn from data.</p>
+</article>
+
+<article class="category">
+    <span class="category_icon"> <i class="fa-solid fa-chart-line"></i></span>
+    <h5>Data Visualization</h5>
+    <p>Turn complex numbers into clear dashboards and visual stories that drive decisions.</p>
+</article>
+
+<article class="category">
+    <span class="category_icon" style="color: var(--color-bg1);"> <i class="fa-solid fa-square-root-variable"></i></span>
+    <h5>Statistics &amp; Math</h5>
+    <p>Apply probability, linear algebra, and hypothesis testing to validate insights.</p>
+</article>
+
+<article class="category">
+    <span class="category_icon"> <i class="fa-solid fa-server"></i></span>
+    <h5>Big Data Engineering</h5>
+    <p>Process massive data pipelines using cloud tools, Spark, and distributed systems.</p>
+</article>
+   </div>
+    </div>
+</section>
+<!------------------------------------------------END OF CATAGORIES------------------------------------------------------->
+
+<section class="courses">
+    <h2>Our Popular Courses</h2>
+    <div class="container courses_container">
+        <article class="course">
+            <div class="course_image">
+                <img src="./image/phyton.jpg" alt="Python for Data Science">
+            </div>
+            <div class="course_info">
+                <h4>Python for Data Science</h4>
+                <p>
+                    Master Python programming, NumPy, Pandas, and data manipulation pipelines for real-world analytics.
+                </p>
+                <a href="course.html?course=python" class="btn btn-primary">Learn More</a>
+            </div>
+        </article>
+
+        <article class="course">
+            <div class="course_image">
+                <img src="./image/cpp.jpg" alt="C++ and Algorithms">
+            </div>
+            <div class="course_info">
+                <h4>C++ &amp; Data Structures</h4>
+                <p>
+                    Build high-performance algorithms, memory-efficient structures, and computational foundations.
+                </p>
+                <a href="course.html?course=cpp" class="btn btn-primary">Learn More</a>
+            </div>
+        </article>
+
+        <article class="course">
+            <div class="course_image">
+                <img src="./image/maths.jpg" alt="Applied Mathematics">
+            </div>
+            <div class="course_info">
+                <h4>Maths for Data Science</h4>
+                <p>
+                    Explore linear algebra, calculus, probability theory, and statistical inference behind AI models.
+                </p>
+                <a href="course.html?course=math" class="btn btn-primary">Learn More</a>
+            </div>
+        </article>
+    </div>
+</section>
+
+<!------------------------------------------------END OF COURSES------------------------------------------------------->
+
+<section class="faqs">
+    <h2>Frequently asked questions</h2>
+    <div class="container faqs_container">
+        <article class="faq">
+            <div class="faq_icon"><i class="fa-solid fa-plus
+
+"></i></div>
+             <div class="question_answer">
+             <h4>What exactly is Data Science?</h4>
+             <p> Data Science combines programming, statistics, and domain knowledge to extract meaningful patterns and predictions from raw data, helping organizations make smarter decisions.
+
+             </p>
+             </div>
+        </article>
+
+
+        <article class="faq">
+            <div class="faq_icon"><i class="fa-solid fa-plus
+
+"></i></div>
+             <div class="question_answer">
+             <h4>What career opportunities exist for Data Scientists in Ethiopia?</h4>
+             <p> Graduates are in high demand across Ethiopian banks, Ethio telecom, Safaricom Ethiopia, fintech startups, NGOs, healthcare research institutes, and government ministries.
+                
+             </p>
+             </div>
+        </article>
+        <article class="faq">
+            <div class="faq_icon"><i class="fa-solid fa-plus
+
+"></i></div>
+             <div class="question_answer">
+             <h4>How is Data Science different from Computer Science or Software Engineering?</h4>
+             <p> Software Engineering focuses on building applications and systems, whereas Data Science focuses on analyzing data, building predictive AI models, and uncovering insights from numbers.
+                
+             </p>
+             </div>
+        </article>
+
+        <article class="faq">
+            <div class="faq_icon"><i class="fa-solid fa-plus
+
+"></i></div>
+             <div class="question_answer">
+             <h4>Do I need strong math skills before joining the department?</h4>
+             <p> You don't need to be a math genius on day one—our BDU curriculum builds your linear algebra, calculus, and probability step by step alongside practical Python coding.
+                
+             </p>
+             </div>
+        </article>
+
+
+        <article class="faq">
+            <div class="faq_icon"><i class="fa-solid fa-plus
+
+"></i></div>
+             <div class="question_answer">
+             <h4>Can I work remotely for international companies from Ethiopia?</h4>
+             <p> Yes. Data Science, Machine Learning, and Data Analytics are among the most remote-friendly tech careers, allowing skilled graduates to work with global companies from Bahir Dar or Addis Ababa.
+                
+             </p>
+             </div>
+        </article>
+
+
+        <article class="faq">
+            <div class="faq_icon"><i class="fa-solid fa-plus
+
+"></i></div>
+             <div class="question_answer">
+             <h4>Which programming languages and tools will I learn at BDU?</h4>
+             <p>You will gain hands-on experience with Python, R, SQL, C++, Pandas, Scikit-Learn, PyTorch, Apache Spark, and dashboarding tools like Power BI and Plotly.
+                </p>
+                
+             </p>
+             </div>
+        </article>
+
+        
+        <article class="faq">
+            <div class="faq_icon"><i class="fa-solid fa-plus
+
+"></i></div>
+             <div class="question_answer">
+             <h4>What job titles can I apply for after graduation?</h4>
+             <p>You can work as a Data Scientist, Data Analyst, Machine Learning Engineer, Business Intelligence (BI) Developer, Data Engineer, or Quantitative Researcher.
+                
+             </p>
+             </div>
+        </article>
+
+
+        <article class="faq">
+            <div class="faq_icon"><i class="fa-solid fa-plus
+
+"></i></div>
+             <div class="question_answer">
+             <h4>Lorem ipsum dolor sit amet consectetur adipisicing elit.</h4>
+             <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo quasi est aliquid blanditiis.
+                
+             </p>
+             </div>
+        </article>
+        <article class="faq">
+            <div class="faq_icon"><i class="fa-solid fa-plus
+
+"></i></div>
+             <div class="question_answer">
+             <h4>How can I stand out and get hired before graduating?</h4>
+             <p>Build real-world portfolio projects using Ethiopian datasets (agriculture, finance, health, or transport), upload your code to GitHub, and participate in local hackathons and internships.
+                
+             </p>
+             </div>
+        </article>
+
+
+        <article class="faq">
+            <div class="faq_icon"><i class="fa-solid fa-plus
+
+"></i></div>
+             <div class="question_answer">
+             <h4>What kind of laptop do I need for Data Science courses?</h4>
+             <p>A laptop with at least 8GB–16GB RAM and an SSD is plenty for coursework. For heavy deep learning models, students use free cloud GPUs like Google Colab and Kaggle.
+                
+             </p>
+             </div>
+        </article>
+    </div>
+</section>
+<!------------------------------------------------END OF FAQ------------------------------------------------------->
+
+<section class="container testimonials_container mySwiper">
+    <h2>FEED BACK</h2>
+    <div class="swiper-wrapper">
+        <article class="testimonial swiper-slide">
+            <div class="avatar">
+                <img src="./image/andrewy.jpg" alt="">
+            </div>
+            <div class="testimonial_info">
+                <h5>Andrew Ng</h5>
+                <small>Founder of DeepLearning.AI &amp; Stanford Adjunct Professor</small>
+            </div>
+            <div class="testimonial_body">
+                <p> "AI is the new electricity. Just as electricity transformed almost everything 100 years ago, today I actually have a hard time thinking of an industry that I don't think AI will transform in the next several years."</p>
+            </div>
+        </article>
+
+         <article class="testimonial swiper-slide">
+            <div class="avatar">
+                <img src="./image/fei.jpg" alt="">
+            </div>
+            <div class="testimonial_info">
+                <h5>Fei-Fei Li</h5>
+                <small>Co-Director of Stanford HAI &amp; Creator of ImageNet</small>
+            </div>
+            <div class="testimonial_body">
+                <p>"Artificial intelligence is not a substitute for human intelligence; it is a tool to amplify human creativity and ingenuity when grounded in high-quality data and human-centered values."</p>
+            </div>
+        </article>
+
+         <article class="testimonial swiper-slide">
+            <div class="avatar">
+                <img src="./image/dj.jpg" alt="">
+            </div>
+            <div class="testimonial_info">
+                <h5>DJ Patil</h5>
+                <small>First Chief Data Scientist of the United States</small>
+            </div>
+            <div class="testimonial_body">
+                <p>"Data science isn't just about building complex algorithms—it's a team sport focused on using data responsibly to solve real problems and make a measurable impact on people's lives."</p>
+            </div>
+        </article>
+
+         <article class="testimonial swiper-slide">
+            <div class="avatar">
+                <img src="./image/hilary.jpg" alt="">
+            </div>
+            <div class="testimonial_info">
+                <h5>Hilary Mason</h5>
+                <small>Data Scientist &amp; Founder of Fast Forward Labs</small>
+            </div>
+            <div class="testimonial_body">
+                <p>"Every great data science project starts with curiosity and a clear question. The real magic happens when you combine statistical rigor with domain knowledge to tell a story people can act on."
+
+                    
+                </p>
+            </div>
+        </article>
+
+    
+    </div>
+      <div class="swiper-pagination"></div>
+</section>
+<!------------------------------------------------END OF TESTIMONIALS------------------------------------------------------->
+
+<footer>
+    <div class="container footer_container">
+
+       <div class="footer_1">
+        <a href="index.html" class="footer_logo"><h4>Data science</h4></a>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. At cum alias rerum assumenda.</p>
+       </div>
+
+
+        <div class="footer_2">
+            <h4>permalinks</h4>
+            <ul class="permalinks">
+                <li><a href="index.html">Home</a></li>
+                  <li><a href="about.html">About</a></li>
+                    <li><a href="course.html">Course</a></li>
+                      <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+ 
+        <div class="footer_3">
+            <h4>primacy</h4>
+            <ul class="privacy">
+                <li><a href="#">Privacy Policy</a></li>
+                  <li><a href="#">Terms and condtions</a></li>
+                    <li><a href="#">Refund Policy</a></li>
+            </ul>
+        </div>
+
+        <div class="footer_4">
+            <h4>contact us </h4>
+            <div>
+                <p>0910234587</p>
+                <p>datascience@email.com</p>
+            </div>
+            <ul class="footer_socials">
+    <li>
+        <a href="#"> <i class="fa-brands fa-instagram"></i></a>
+    </li>
+    <li>
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+    </li>
+    <li>
+        <a href="#"> <i class="fa-brands fa-x-twitter"></i></a>
+    </li>
+    <li>
+        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+    </li>
+</ul>
+        </div>
+
+        <div class="footer_copyright">
+            <small>copyright &copy; datascience department</small>
+        </div>
+    </div>
+</footer>
+<!------------------------------------------------END OF FOOTER------------------------------------------------------->
+
+
+
+
+
+
+
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+<script src="main.js"></script>
+
+<script>
+    var swiper = new Swiper('.mySwiper', {
+        slidesPerView: 1,
+        spaceBetween: 30,
+        pagination: {
+          el: '.swiper-pagination',
+          clickable: true,
+        },
+        //when window width is>= 600 px 
+        breakpoints:{
+            600:{
+                slidesPerView:2
+            }
+        }
+      });
+</script>
+
+
+</body>
+</html>
