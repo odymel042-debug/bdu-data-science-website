@@ -76,7 +76,7 @@ const bduCourses = [
         title: "Python for Data Science",
         credits: "4 Credit Hours",
         level: "Year 2 • Semester I",
-        image: "./image/phyton.jpg",
+        image: "./phyton.jpg",
         description: "Build practical fluency in Python for cleaning, transforming, and analyzing structured and unstructured datasets across real-world applications.",
         topics: [
             "Python Syntax & Data Structures",
@@ -93,7 +93,7 @@ const bduCourses = [
         title: "C++ & Data Structures",
         credits: "4 Credit Hours",
         level: "Year 1 • Semester II",
-        image: "./image/cpp.jpg",
+        image: "./cpp.jpg",
         description: "Master high-performance computing under the hood by implementing core data structures and algorithmic optimizations essential for large-scale processing.",
         topics: [
             "Pointers & Memory Management",
@@ -110,7 +110,7 @@ const bduCourses = [
         title: "Mathematics for Data Science",
         credits: "4 Credit Hours",
         level: "Year 2 • Semester I",
-        image: "./image/maths.jpg",
+        image: "./maths.jpg",
         description: "Develop the mathematical intuition powering modern machine learning algorithms, optimization, and multidimensional data transformations.",
         topics: [
             "Vectors, Matrices & Eigenvalues",
@@ -127,7 +127,7 @@ const bduCourses = [
         title: "SQL & Database Systems",
         credits: "3 Credit Hours",
         level: "Year 2 • Semester II",
-        image: "./image/sql.jpg",
+        image: "./sql.jpg",
         description: "Learn how to design relational schemas, write complex analytical SQL queries, and manage both SQL and NoSQL databases at scale.",
         topics: [
             "Relational Schema & Normalization",
@@ -144,7 +144,7 @@ const bduCourses = [
         title: "Machine Learning",
         credits: "4 Credit Hours",
         level: "Year 3 • Semester I",
-        image: "./image/ai.jpg",
+        image: "./ai.jpg",
         description: "Train, evaluate, and deploy supervised and unsupervised learning models using Scikit-Learn to solve predictive problems.",
         topics: [
             "Linear & Logistic Regression",
@@ -161,7 +161,7 @@ const bduCourses = [
         title: "Probability & Applied Statistics",
         credits: "3 Credit Hours",
         level: "Year 2 • Semester II",
-        image: "./image/stat.jpg",
+        image: "./stat.jpg",
         description: "Use statistical reasoning and R/Python tooling to test hypotheses, quantify uncertainty, and extract reliable conclusions from noisy data.",
         topics: [
             "Probability Distributions & Bayes Theorem",
@@ -178,7 +178,7 @@ const bduCourses = [
         title: "Data Visualization & BI",
         credits: "3 Credit Hours",
         level: "Year 3 • Semester I",
-        image: "./image/data visuization.jpg",
+        image: "./data visuization.jpg",
         description: "Transform complex datasets into clear visual narratives and interactive executive dashboards that support data-driven decision-making.",
         topics: [
             "Visual Perception & Design Principles",
@@ -195,7 +195,7 @@ const bduCourses = [
         title: "Big Data Engineering",
         credits: "4 Credit Hours",
         level: "Year 3 • Semester II",
-        image: "./image/big data.jpg",
+        image: "./big data.jpg",
         description: "Architect scalable ETL pipelines and process massive datasets across distributed clusters using Apache Spark and cloud tools.",
         topics: [
             "Distributed File Systems (HDFS)",
@@ -212,7 +212,7 @@ const bduCourses = [
         title: "Deep Learning & Neural Networks",
         credits: "4 Credit Hours",
         level: "Year 4 • Semester I",
-        image: "./image/neural netowrk.jpg",
+        image: "./neural netowrk.jpg",
         description: "Explore deep neural architectures for computer vision and natural language processing using PyTorch and TensorFlow.",
         topics: [
             "Perceptrons & Backpropagation",
